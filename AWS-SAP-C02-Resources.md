@@ -30,7 +30,7 @@ Focusing on complex multi-tier enterprise migrations, disaster recovery architec
 
 * [Passing AWS Solutions Architect Professional (SAP-C02) Essential Prep Notes](https://telegra.ph/Passing-AWS-SAP-C02-My-Essential-Prep-Notes-08-16)
 
-* ---
+---
 
 ## 🌐 Field Practice & Exam Insights
 * [Passing AWS SAP-C02: My Essential Prep Notes](https://telegra.ph/Passing-AWS-SAP-C02-My-Essential-Prep-Notes-08-16) - Key study notes, multi-account governance architectures, and scenario breakdown.
