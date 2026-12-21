@@ -54,4 +54,17 @@ Learning AWS as a student can feel overwhelming at first because there are so ma
 - [ ] Deploy a containerized app using ECS / Fargate
 - [ ] Complete scenario-based practice tests for SAA-C03
 
+## Official AWS Docs & Free Interactive Study Tools (2026)
+
+### Official References
+- [AWS Certified Solutions Architect - Associate (SAA-C03) Official Guide](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
+- [AWS IAM Policy Evaluation Logic Documentation](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
+- [Amazon S3 Storage Classes Official Overview](https://aws.amazon.com/s3/storage-classes/)
+
+### Free Browser Labs & Comparison Matrices (No Login Required)
+- **AWS IAM/S3 JSON Policy Line-Click Debugger**: [Practice diagnosing `aws:SecureTransport` Explicit Deny & S3 ARN errors](https://www.exam4pass.com/examsQuestionList/SAA-C03#pbq-lab)
+- **SAA-C03 Interactive Readiness Check + 4-Domain Radar**: [10-Question Free Simulator](https://www.exam4pass.com/examsQuestionList/SAA-C03)
+- **Architecture Decision Matrices**:
+  - [ALB vs NLB vs GWLB](https://www.exam4pass.com/guides/alb-vs-nlb-vs-gwlb) · [S3 Storage Classes](https://www.exam4pass.com/guides/s3-storage-classes-comparison) · [SQS vs SNS vs EventBridge](https://www.exam4pass.com/guides/sqs-vs-sns-vs-eventbridge) · [VPC Peering vs Transit Gateway vs PrivateLink](https://www.exam4pass.com/guides/vpc-peering-vs-transit-gateway) · [Aurora vs RDS vs DynamoDB](https://www.exam4pass.com/guides/aurora-vs-rds-vs-dynamodb)
+```
 *Thanks for stopping by! Feel free to star ⭐️ this repo if you're also on your AWS learning journey.*
